@@ -8,7 +8,7 @@ import os
 
 LINE = (
     "I deployed Friday at 5pm, then PagerDuty buzzed through Saturday's "
-    "family arisan until Auntie asked if my second wife was calling."
+    "family arisan until Auntie asked if my second wife was calling again."
 )
 
 
